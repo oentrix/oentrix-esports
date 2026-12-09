@@ -1,23 +1,23 @@
-# Oentrix Intelligence
+# Oentrix Esports
 
-Oentrix Intelligence — AI tool by Oentrix.
+Oentrix Esports website.
 
 ## About
 
-The live site presents Oentrix Intelligence as an intelligent AI workspace with a chat interface. Visitors can start a new chat, ask questions, attach an image or use voice controls, and the homepage links to login and registration for saving projects and history.
+The live site presents Oentrix Esports as a tournament platform for competitive Free Fire matches. Its homepage lists match categories, a leaderboard, a store, and about and contact pages, with login and registration links.
 
 ## Features / Services
 
-- AI chat workspace with a new chat option
-- Ask questions or ask to create a photo from the message box
-- Image attachment in the chat interface
-- Voice chat mode and voice input controls
-- New project creation
-- Login and registration for saving projects, search and history
+- Free Fire matches including Battle Royal and Clash Squad
+- CS 2 vs 2 and Lone Wolf 1v1 / 2v2 categories
+- Craftland map and free match categories
+- Leaderboard and store sections
+- Daily matches described in the site footer
+- Login and registration for players
 
 ## Website
 
-[https://intelligence.oentrix.com](https://intelligence.oentrix.com)
+[https://esports.oentrix.com](https://esports.oentrix.com)
 
 ## Repository structure
 
